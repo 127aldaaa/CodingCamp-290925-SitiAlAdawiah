@@ -1,0 +1,184 @@
+body {
+  font-family: Arial, sans-serif;
+  background: white; 
+  color: #e2e8f0;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 160px;
+}
+header {
+  background: #f052db;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+.container {
+  width: 100%;
+  max-width: 700px;
+  background: #f7c1f4;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px #f052db;
+}
+
+h1 {
+  text-align: center;
+  color: #f052db;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+form input {
+  flex: 1;
+  padding: 10px;
+  border: 10px #f052db;
+  border-radius: 6px;
+}
+.btn.filter {
+  background: #f052db;   
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn.filter:hover {
+  background: #f052db;   
+}
+
+.btn {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn.add {
+  background: #f052db;
+  color: white;
+}
+
+.btn.add:hover {
+  background: #f052db;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+.controls input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+}
+
+.delete-all {
+  background: #f052db;
+  color: white;
+}
+
+.delete-all:hover {
+  background: #f052db;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #f052db;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+tbody tr {
+  border-bottom: 1px solid #f052db;
+}
+
+tbody tr:hover {
+  background: #f052db;
+}
+
+.empty {
+  text-align: center;
+  color: white;
+}
+
+.status {
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.pending {
+  background: #f052db;
+  color: #f7c1f4;
+}
+
+.done {
+  background:  #f052db;
+  color: white;
+}
+
+.action-btn {
+  margin-right: 8px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.action-btn.done-btn {
+  background: white;
+  color: #f052db;
+}
+
+.action-btn.done-btn:hover {
+  background: #f052db;
+}
+
+.action-btn.delete-btn {
+  background: #f052db;
+  color: #f052db;
+}
+
+.action-btn.delete-btn:hover {
+  background: #f052db;
+}
+
+.btn filter{
+  color: white;
+  background-color: #f052db;
+}
+
+footer {
+  background: #f052db;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}

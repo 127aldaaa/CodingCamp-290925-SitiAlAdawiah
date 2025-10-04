@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <p> Mini Project RevoU Software Engineering Coding Camp</p>
+    </header>
+  <div class="container">
+    <h1>To-do List</h1>
+
+    <!-- Form Input -->
+    <form id="todo-form">
+      <input type="text" id="task" placeholder="Add a todo..." required>
+      <input type="date" id="date" required>
+      <button type="submit" class="btn add">+</button>
+    </form>
+
+    <!-- Filter & Delete All -->
+    <div class="controls">
+     <button id="filter" class="btn filter">FILTER</button>
+      <button id="delete-all" class="btn delete-all">DELETE ALL</button>
+    </div>
+
+    <!-- Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Due Date</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="todo-list">
+        <tr><td colspan="4" class="empty">No task found</td></tr>
+      </tbody>
+    </table>
+  </div>
+    <script src="script.js"></script>
+
+    <footer>
+      <p>&copy; by.siti-al-adawiah</p>
+    </footer>
+</body>
+</html>
